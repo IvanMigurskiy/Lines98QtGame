@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+<class>about</class>
+<widget class="QDialog" name="about">
+<property name="geometry">
+<rect>
+<x>0</x>
+<y>0</y>
+<width>450</width>
+<height>248</height>
+</rect>
+</property>
+<property name="windowTitle">
+<string>Dialog</string>
+</property>
+<widget class="QLabel" name="label">
+<property name="geometry">
+<rect>
+<x>20</x>
+<y>10</y>
+<width>411</width>
+<height>221</height>
+</rect>
+</property>
+<property name="text">
+<string>Rules:
+The player’s task is to collect a line of balls of the same color.
+Such a line can have a horizontal, vertical, or diagonal direction.
+In order for the balls to burst and the player to earn their points,
+you need at least five balls of the same color to be collected in a
+line. By controlling the mouse, the player moves the desired ball
+at any distance. However, if the "passage" is blocked, the ball
+cannot be moved. The ball does not move diagonally. After each move,
+which did not lead to the destruction of the balls and getting points,
+three balls of any color randomly fall out.When the time comes, and
+all the cells are filled with colored balls, the game stops, and
+the player checks his total points, compares with the best results.</string>
+</property>
+</widget>
+</widget>
+<resources/>
+<connections/>
+</ui>
